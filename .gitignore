@@ -1,0 +1,36 @@
+# Node modules
+node_modules/
+npm-debug.log
+yarn-error.log
+.pnp
+.pnp.js
+
+# Frontend build
+dist/
+build/
+frontend/dist/
+
+# Backend target
+backend/target/
+backend/.class
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Package lock files (optional, uncomment if you want to track these)
+# package-lock.json
+# yarn.lock
